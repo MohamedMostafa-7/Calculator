@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: sans-serif;
+}
+
+.Calculator {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+}
+
+.body-calc {
+    width: 400px;
+    height: 600px;
+    background-color: #161616;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #fff;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+.headCalc {
+    padding: 16px;
+    color: #fff;
+}
+
+.head-result {
+    height: 150px;
+    padding: 16px;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    font-size: 40px;
+    background-color: transparent;
+    color: #fff;
+}
+
+.head-result .history {
+    width: 100%;
+}
+
+.head-result .history input {
+    padding: 5px 0px;
+    width: 100%;
+    height: auto;
+    text-align: right;
+    font-size: 13px;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    outline: none;
+}
+
+.head-result .result {
+    height: 40%;
+}
+
+.head-result input {
+    width: 100%;
+    height: 100%;
+    text-align: right;
+    font-size: 40px;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    outline: none;
+}
+
+.numbers-inputs {
+    flex: 1;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.btn {
+    width: 24%;
+    height: 19%;
+    font-size: 22px;
+    color: #fff;
+    background-color: #333;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.btn:hover {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.btn:active {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.btn:focus {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.btn:disabled {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.btn:disabled:hover {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.btn:disabled:active {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.btn:disabled:focus {
+    background-color: #ff0000;
+    color: #fff;
+}

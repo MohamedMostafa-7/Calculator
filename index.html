@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- css -->
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <section class="Calculator">
+        <div class="body-calc">
+            <div class="headCalc">
+                <h5>Calculator</h5>
+            </div>
+            <div class="head-result">
+                <div class="history">
+                    <input type="text" id="history" readonly>
+                </div>
+                <div class="result">
+                    <input type="text" id="result" readonly>
+                </div>
+            </div>
+            <div class="numbers-inputs">
+                <!-- row4 -->
+                <button class="btn">%</button>
+                <button class="btn">/</button>
+                <button class="btn" id="clear">C</button>
+                <button class="btn" data-action="delete">
+                    <i class="fa-solid fa-delete-left"></i>
+                </button>
+                <!-- End row4 -->
+                <!-- row3 -->
+                <button class="btn">7</button>
+                <button class="btn">8</button>
+                <button class="btn">9</button>
+                <button class="btn">*</button>
+                <!-- End row3 -->
+                <!-- row2 -->
+                <button class="btn">4</button>
+                <button class="btn">5</button>
+                <button class="btn">6</button>
+                <button class="btn">-</button>
+                <!-- End row2 -->
+                <!-- row1 -->
+                <button class="btn">1</button>
+                <button class="btn">2</button>
+                <button class="btn">3</button>
+                <button class="btn">+</button>
+                <!-- End row1 -->
+                <button class="btn" id="square"><span>x</span><sup>2</sup></button>
+                <button class="btn">0</button>
+                <button class="btn">.</button>
+                <button class="btn" id="equal">=</button>
+            </div>
+        </div>
+    </section>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
